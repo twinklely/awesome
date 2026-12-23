@@ -1,8 +1,10 @@
 {
   "devDependencies": {
+    "mermaid": "^11.17.2",
     "vite": "^8.4.5",
     "vite-plugin-vitepress-auto-nav": "^4.0.0",
-    "vitepress": "^1.6.4"
+    "vitepress": "^1.6.4",
+    "vitepress-mermaid-plugin": "^3.0.0"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",

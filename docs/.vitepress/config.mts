@@ -1,18 +1,31 @@
 import { defineConfig } from 'vitepress'
 
 import AutoNav from 'vite-plugin-vitepress-auto-nav'
+import { withMermaid } from "vitepress-mermaid-plugin"
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default withMermaid({
   base: '/awesome/',
   title: "Awesome",
   description: "描述",
   vite: {
+    optimizeDeps: {
+      include: [
+        'fastdom',
+        'fastdom/extensions/fastdom-promised.js',
+        'dayjs', // 如果页面涉及日期处理，建议一并加入
+      ],
+    },
     plugins: [
       AutoNav({
         // 你的自定义配置（可选）
       })
     ]
+  },
+  mermaid: {
+    // Mermaid 配置项（可选）
+    // 注意：此处设置的 theme 仅对亮色模式生效，深色模式会自动切换
+    theme: 'default', // 可选值：'default' | 'dark' | 'forest' | 'neutral'
   },
   themeConfig: {
     logo: '/icon.png',
