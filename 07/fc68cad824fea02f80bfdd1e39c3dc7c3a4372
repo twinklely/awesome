@@ -1,0 +1,16 @@
+docs/notes/用户访问限制实现.md
+  h_20abf1cbb6bcb3 38-40,47,59-61,70
+docs/.vitepress/config.mts
+  h_20abf1cbb6bcb3 4,7,12-18,25-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "07fc68cad824fea02f80bfdd1e39c3dc7c3a4372",
+  "prompts": {},
+  "humans": {
+    "h_20abf1cbb6bcb3": {
+      "author": "justin_xiao <justin_xiao@sekorm.com>"
+    }
+  }
+}
