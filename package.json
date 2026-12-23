@@ -1,10 +1,15 @@
 {
   "devDependencies": {
+    "vite": "^8.4.5",
+    "vite-plugin-vitepress-auto-nav": "^4.0.0",
     "vitepress": "^1.6.4"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs"
+  },
+  "dependencies": {
+    "vitepress-auto-nav": "^1.2.0"
   }
 }

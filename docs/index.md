@@ -9,7 +9,7 @@ hero:
   actions:
     - theme: brand
       text: 快速开始
-      link: /info/base
+      link: /info/如何在一天内彻底改变你的人生
     - theme: alt
       text: Github首页
       link: https://github.com/twinklely/awesome
@@ -17,13 +17,13 @@ hero:
 
 features:
   - title: Java
-    details: Java基础知识总结
+    #details: Java基础知识总结
     link: /java/Java IO 基础知识总结
-  - title: Go
-    details: Go的GC算法
-    link: /go/Go的GC采用什么算法？如何减少 GC 压力？
-  - title: Spring
-    details: Spring实现原理
-    link: /spring/Spring AOP 的实现原理（JDK 动态代理 vs CGLIB）
+  - title: Info
+    #details: info
+    link: /info/如何在一天内彻底改变你的人生
+  - title: Notes
+    #details: note
+    link: /notes/用户访问限制实现方案
 ---
 
